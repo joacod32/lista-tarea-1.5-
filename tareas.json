@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1758826853290,
+    "texto": "ola",
+    "categoria": "otro",
+    "completada": false,
+    "favorita": false
+  },
+  {
+    "id": 1759166054691,
+    "texto": "biologia",
+    "categoria": "estudio",
+    "completada": false,
+    "favorita": false
+  },
+  {
+    "id": 1759166061133,
+    "texto": "esplicar",
+    "categoria": "estudio",
+    "completada": false,
+    "favorita": false
+  },
+  {
+    "id": 1760910086965,
+    "texto": "hola",
+    "categoria": "personal",
+    "completada": false,
+    "favorita": false
+  },
+  {
+    "id": 1760910876607,
+    "texto": "hola",
+    "categoria": "otro",
+    "completada": false,
+    "favorita": false
+  }
+]
